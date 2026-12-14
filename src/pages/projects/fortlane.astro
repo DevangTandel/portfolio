@@ -1,0 +1,57 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Nav from "../../components/Nav.astro";
+---
+<BaseLayout title="Fortlane — Devang Tandel" description="A modular Flutter tower-defense game exploration.">
+  <Nav />
+  <main class="detail shell">
+    <a class="back" href="/#work">Back to selected work</a>
+    <p class="eyebrow">Project 02 · Flutter · Game systems</p>
+    <h1>Fortlane</h1>
+    <p class="lede">A tactical defense game built around clear systems and satisfying decisions.</p>
+    <div class="detail-visual game">
+      <div class="tower">⌖</div>
+      <div class="lane"></div>
+      <div class="lane lane-two"></div>
+      <span>Gameplay system · Concept</span>
+    </div>
+    <div class="detail-columns">
+      <aside>
+        <p class="eyebrow">Platform</p>
+        <p>Flutter · Dart</p>
+        <p class="eyebrow">Focus</p>
+        <p>Gameplay architecture, progression, rendering</p>
+        <p class="eyebrow">Status</p>
+        <p>Concept / prototype planning</p>
+      </aside>
+      <article>
+        <h2>Intent</h2>
+        <p>Explore how a tower-defense game can be structured with testable gameplay rules, deterministic simulation, data-driven tower definitions, and clean separation between game state and presentation.</p>
+        <h2>Systems to build</h2>
+        <ul>
+          <li>Wave director and enemy path progression</li>
+          <li>Target selection, attack cadence, and projectile behavior</li>
+          <li>Data-driven tower stats and upgrade trees</li>
+          <li>Pause, speed controls, save state, and progression</li>
+          <li>Performance profiling across device classes</li>
+        </ul>
+        <h2>Architecture direction</h2>
+        <div class="detail-tags"><span>Domain simulation</span><span>Entity state</span><span>Event-driven updates</span><span>Rendering separation</span><span>Balance data</span></div>
+        <div class="callout">The page describes intended architecture and scope. Add screenshots, measured performance, and implementation decisions after the prototype is playable.</div>
+      </article>
+    </div>
+    <a class="back bottom-back" href="/#work">Explore other projects</a>
+  </main>
+</BaseLayout>
+<style>
+.tower { z-index: 2; font-size: 72px; color: #1d1d1f; }
+.lane {
+  position: absolute;
+  width: 120%;
+  height: 70px;
+  border: 16px solid #d2d2d7;
+  border-radius: 50%;
+  transform: rotate(-20deg);
+}
+.lane-two { transform: rotate(25deg); width: 90%; height: 110px; border-color: #86868b; opacity: 0.45; }
+</style>
