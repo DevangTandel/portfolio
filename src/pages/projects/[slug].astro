@@ -1,0 +1,54 @@
+---
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import Nav from "../../components/Nav.astro";
+import { work } from "../../data/work.js";
+
+export function getStaticPaths() {
+  return work.map((project) => ({
+    params: { slug: project.slug },
+    props: { project }
+  }));
+}
+
+const { project } = Astro.props;
+---
+<BaseLayout title={`${project.title} — DevangKumar Tandel`} description={project.summary}>
+  <Nav />
+  <main class="case">
+    <a class="back" href="/#projects">← ALL PROJECTS</a>
+    <p class="label">{project.category.toUpperCase()}</p>
+    <h1>{project.title}<span>.</span></h1>
+    <p class="case-lead">{project.lede}</p>
+    {project.shots.length ? (
+      <div class="shot-row">
+        {project.shots.map((src) => <img src={src} alt={`${project.title} on the App Store`} />)}
+      </div>
+    ) : (
+      <div class="case-art split-image"></div>
+    )}
+    <div class="case-grid">
+      <aside>
+        {project.facts.map(([label, value]) => (
+          <>
+            <p>{label.toUpperCase()}</p>
+            <b>{value}</b>
+          </>
+        ))}
+        <p>APP STORE</p>
+        <b><a href={project.store} target="_blank" rel="noreferrer">View listing</a></b>
+      </aside>
+      <article>
+        {project.body.map((section) => (
+          <>
+            <h2>{section.heading}</h2>
+            <p>{section.text}</p>
+          </>
+        ))}
+      </article>
+    </div>
+  </main>
+  <footer>
+    <a class="brand" href="/#top"><span class="monogram">DT</span><span>DevangKumar Tandel</span></a>
+    <a href="/#projects">← BACK TO PROJECTS</a>
+  </footer>
+</BaseLayout>
