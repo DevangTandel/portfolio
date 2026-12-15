@@ -18,7 +18,7 @@ const { project } = Astro.props;
     <a class="back" href="/#projects">← ALL PROJECTS</a>
     <p class="label">{project.category.toUpperCase()}</p>
     <h1>{project.title}<span>.</span></h1>
-    <p class="case-lead">{project.lede}</p>
+    <p class="case-lead">{project.purpose}</p>
     {project.shots.length ? (
       <div class="shot-row">
         {project.shots.map((src) => <img src={src} alt={`${project.title} on the App Store`} />)}
@@ -38,12 +38,20 @@ const { project } = Astro.props;
         <b><a href={project.store} target="_blank" rel="noreferrer">View listing</a></b>
       </aside>
       <article>
-        {project.body.map((section) => (
+        <h2>The problem</h2>
+        <p>{project.problem}</p>
+        <h2>Engineering</h2>
+        <ul class="case-points">
+          {project.highlights.map((item) => <li>{item}</li>)}
+        </ul>
+        <h2>My contribution</h2>
+        <p>{project.contribution}</p>
+        {project.outcome ? (
           <>
-            <h2>{section.heading}</h2>
-            <p>{section.text}</p>
+            <h2>Outcome</h2>
+            <p>{project.outcome}</p>
           </>
-        ))}
+        ) : null}
       </article>
     </div>
   </main>

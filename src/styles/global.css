@@ -195,6 +195,12 @@ body { overflow-x: hidden; }
   color: #9aa1b5;
   font-size: 13px;
 }
+.timeline .scope {
+  margin: 10px 0 0;
+  font-size: 13px;
+  line-height: 1.5;
+  color: #e4e7f2;
+}
 .timeline ul {
   margin: 12px 0 0;
   padding-left: 1.1em;
@@ -242,6 +248,15 @@ body { overflow-x: hidden; }
   height: 44px;
   font-size: 20px;
 }
+.capabilities .cap-icon svg {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+.capabilities .ios-icon { color: #f2f2f4; }
+.capabilities .flutter-icon { color: #54c5f8; }
+.capabilities .arch-icon { color: #c4b5fd; }
+.capabilities .perf-icon { color: #6ee7b7; }
 .capabilities h3 {
   font: 600 20px "Space Grotesk", sans-serif;
   margin: 18px 0 8px;
@@ -262,14 +277,36 @@ body { overflow-x: hidden; }
   margin: auto 0 0;
 }
 .capabilities li {
-  font-size: 11px;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  font-size: 12px;
   line-height: 1;
-  color: #e4e7f2;
-  border: 1px solid #3a3f52;
   border-radius: 999px;
-  padding: 6px 9px;
-  background: #12141e;
+  padding: 6px 10px;
+  border: 1px solid transparent;
 }
+.capabilities li svg {
+  width: 14px;
+  height: 14px;
+  flex-shrink: 0;
+}
+.capabilities li.swift { color: #ffb4a2; background: #f0513824; border-color: #f0513888; }
+.capabilities li.objc { color: #b7d0ff; background: #5b8def24; border-color: #5b8def88; }
+.capabilities li.uikit { color: #b6ecff; background: #64d2ff24; border-color: #64d2ff88; }
+.capabilities li.swiftui { color: #f3e8ff; background: #bf5af224; border-color: #bf5af288; }
+.capabilities li.concurrency { color: #e4d4ff; background: #c084fc24; border-color: #c084fc88; }
+.capabilities li.flutter { color: #c8f1ff; background: #54c5f824; border-color: #54c5f888; }
+.capabilities li.dart { color: #c5e4ff; background: #0175c224; border-color: #0175c288; }
+.capabilities li.appstore { color: #d6e8ff; background: #0a84ff24; border-color: #0a84ff88; }
+.capabilities li.clean { color: #ddd6fe; background: #a78bfa24; border-color: #a78bfa88; }
+.capabilities li.mvvm { color: #d7f3ff; background: #38bdf824; border-color: #38bdf888; }
+.capabilities li.mentoring { color: #fce7ff; background: #f0abfc24; border-color: #f0abfc88; }
+.capabilities li.estimation { color: #fde68a; background: #fbbf2424; border-color: #fbbf2488; }
+.capabilities li.profiling { color: #bbf7d0; background: #34d39924; border-color: #34d39988; }
+.capabilities li.xctest { color: #dbeafe; background: #60a5fa24; border-color: #60a5fa88; }
+.capabilities li.fastlane { color: #cffafe; background: #22d3ee24; border-color: #22d3ee88; }
+.capabilities li.testflight { color: #e0e7ff; background: #818cf824; border-color: #818cf888; }
 @media (max-width: 1000px) {
   .capability-grid { grid-template-columns: 1fr 1fr; }
 }
@@ -279,4 +316,68 @@ body { overflow-x: hidden; }
   .capabilities h3 { font-size: 18px; }
   .capabilities p { font-size: 13px; }
   .hero h1 { font-size: clamp(38px, 10.5vw, 48px); }
+}
+.project-grid > .project {
+  flex-basis: 380px;
+  width: 380px;
+}
+.project-media { display: block; color: inherit; }
+.project-content h3 a { color: inherit; }
+.project-content > p { min-height: 0; }
+.project-kicker {
+  margin: 16px 0 0;
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: #aebaff;
+}
+.project-highlights {
+  list-style: none;
+  margin: 8px 0 0;
+  padding: 0;
+}
+.project-highlights li {
+  position: relative;
+  margin: 6px 0;
+  padding-left: 12px;
+  font-size: 12px;
+  line-height: 1.45;
+  color: #c5cad8;
+}
+.project-highlights li::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0.55em;
+  width: 5px;
+  height: 5px;
+  border-radius: 50%;
+  background: #c084fc;
+}
+.project-contribution,
+.project-outcome {
+  margin: 6px 0 0;
+  font-size: 12px;
+  line-height: 1.5;
+  color: #e4e7f2;
+}
+.project-outcome { color: #d5d3ff; }
+.project-foot {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+}
+.project-foot a { color: #c6a3ff; }
+.case-points {
+  margin: 0 0 8px;
+  padding-left: 1.1em;
+}
+.case-points li {
+  margin: 8px 0;
+  color: #c5cad8;
+  font-size: 15px;
+  line-height: 1.5;
+}
+@media (max-width: 720px) {
+  .about { grid-template-columns: 1fr; }
 }
