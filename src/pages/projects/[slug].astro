@@ -13,18 +13,21 @@ export function getStaticPaths() {
 const { project } = Astro.props;
 ---
 <BaseLayout title={`${project.title} — DevangKumar Tandel`} description={project.summary}>
-  <Nav />
-  <main class="case">
+  <Nav active="projects" />
+  <main class="case" id="top" tabindex="-1">
     <a class="back" href="/#projects">← ALL PROJECTS</a>
     <p class="label">{project.category.toUpperCase()}</p>
     <h1>{project.title}<span>.</span></h1>
-    <p class="case-lead">{project.purpose}</p>
+    <p class="case-lead">{project.role}</p>
     {project.shots.length ? (
       <div class="shot-row">
-        {project.shots.map((src) => <img src={src} alt={`${project.title} on the App Store`} />)}
+        {project.shots.map((src, index) => <img src={src} alt={project.shotAlts[index]} />)}
       </div>
     ) : (
-      <div class="case-art split-image"></div>
+      <div class="shot-note">
+        <p>Screenshots not available</p>
+        <p>{project.facts.find(([label]) => label === "Focus")?.[1]}</p>
+      </div>
     )}
     <div class="case-grid">
       <aside>
@@ -37,22 +40,17 @@ const { project } = Astro.props;
         <p>APP STORE</p>
         <b><a href={project.store} target="_blank" rel="noreferrer">View listing</a></b>
       </aside>
-      <article>
-        <h2>The problem</h2>
-        <p>{project.problem}</p>
-        <h2>Engineering</h2>
-        <ul class="case-points">
-          {project.highlights.map((item) => <li>{item}</li>)}
-        </ul>
-        <h2>My contribution</h2>
-        <p>{project.contribution}</p>
-        {project.outcome ? (
-          <>
-            <h2>Outcome</h2>
-            <p>{project.outcome}</p>
-          </>
-        ) : null}
-      </article>
+      {(project.detail || project.outcome) && (
+        <article>
+          {project.detail ? (
+            <>
+              <h2>On this product</h2>
+              <p>{project.detail}</p>
+            </>
+          ) : null}
+          {project.outcome ? <p class="case-outcome">{project.outcome}</p> : null}
+        </article>
+      )}
     </div>
   </main>
   <footer>

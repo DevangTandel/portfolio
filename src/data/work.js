@@ -17,8 +17,15 @@ export const work = [
     ],
     contribution: "I designed the architecture and implemented the app, including the location service and map service. I also handled code review and task allocation.",
     outcome: "Bug reports dropped by nearly 20%.",
+    role: "Architecture and implementation, including the location and map services",
+    detail: "The App Store listing describes Trakzee as a vehicle-tracking app for a car, bike, or bus, including route recording. It names support for 200+ devices, notifications, a fuel-consumption report, real-time tracking, and a monthly driving and stoppage report. Uffizio publishes it.",
     store: "https://apps.apple.com/in/app/trakzee/id1396516275",
     shots: ["/apps/trakzee-1.jpg", "/apps/trakzee-2.jpg", "/apps/trakzee-3.jpg"],
+    shotAlts: [
+      "Trakzee fleet dashboard with the status chart",
+      "Trakzee map of the fleet",
+      "Trakzee live vehicle on the map"
+    ],
     facts: [
       ["Platform", "iOS · Swift 5"],
       ["Ownership", "Architecture and implementation"],
@@ -46,8 +53,15 @@ export const work = [
     ],
     contribution: "I designed the architecture and implemented the app in Swift 5, including geolocation, geofencing, and field reports.",
     outcome: "",
+    role: "Architecture and implementation, including geofencing, field reports, and offline behavior",
+    detail: "The App Store listing describes TaskEye as a field-staff monitoring and task-management app. It names a dashboard of today’s tasks, tasks on a map, on-duty and off-duty, expenses, leave, reports and charts, attendance, image verification, and meeting audio. Uffizio publishes it.",
     store: "https://apps.apple.com/in/app/taskeye/id1423031931",
     shots: ["/apps/task-eye-1.jpg", "/apps/task-eye-2.jpg", "/apps/task-eye-3.jpg"],
+    shotAlts: [
+      "Task Eye home screen with duty status",
+      "Task Eye task calendar",
+      "Task Eye task list for a day"
+    ],
     facts: [
       ["Platform", "iOS · Swift 5"],
       ["Ownership", "Architecture and implementation"],
@@ -73,13 +87,22 @@ export const work = [
       "Individual ownership from UI through release"
     ],
     contribution: "I developed this application from scratch and deployed it on the App Store. I kept it current from Swift 2.1 through Swift 5.1.",
-    outcome: "",
+    outcome: "10,000 App Store downloads.",
+    role: "Individual developer, from scratch through App Store release",
+    detail: "The App Store lists the app as ExtraMiles, a free rewards program. Emirates Islamic Skywards cardholders earn up to 3 miles per dollar, and every member earns 1 mile per dollar, plus discounts at UAE merchants. Miles and discounts come from hotel booking, airlines, car rental, and online shopping, including Booking.com, Agoda, HotelsCombined, Souq, Emirates Holidays, and Etihad.",
     store: "https://apps.apple.com/ae/app/extramiles/id899249120",
+    poster: true,
     shots: ["/apps/extra-miles-1.jpg", "/apps/extra-miles-2.jpg", "/apps/extra-miles-3.jpg"],
+    shotAlts: [
+      "Extra Miles create-account screen",
+      "Extra Miles sign-in screen",
+      "Extra Miles home screen with available miles"
+    ],
     facts: [
       ["Platform", "iOS · Swift"],
       ["Focus", "Rewards for a travel destination"],
       ["Role", "Individual developer, from scratch"],
+      ["Downloads", "10,000 on the App Store"],
       ["Status", "Published on the App Store"]
     ],
     body: [
@@ -111,8 +134,16 @@ export const work = [
     ],
     contribution: "I built the bill-splitting and group-order module.",
     outcome: "",
+    role: "Bill-splitting and group-order module",
+    detail: "The listing describes Dinenow as more than a food-order app: delivery, pickup, or at the table. People can filter restaurants, order and pay in the restaurant, reserve a table, and pre-order so the food is served when they arrive. A group can order together, set who pays and a per-person limit, and split the bill by people or by dishes. Dinenow GmbH publishes it.",
     store: "https://apps.apple.com/in/app/dinenow/id1496734319",
-    shots: [],
+    poster: true,
+    shots: ["/apps/dine-now-1.jpg", "/apps/dine-now-2.jpg", "/apps/dine-now-3.jpg"],
+    shotAlts: [
+      "Dine Now menu with dishes and a cart",
+      "Dine Now order screen for delivery, pickup, or at the table",
+      "Dine Now restaurant list"
+    ],
     facts: [
       ["Platform", "iOS"],
       ["Focus", "Bill splitting and group orders"],
@@ -147,8 +178,16 @@ export const work = [
     ],
     contribution: "I developed the iOS app in Swift 3.1.",
     outcome: "",
+    role: "Native iOS app in Swift 3.1",
+    detail: "The App Store lists the app as Happy Home, for Happy Home Group in Surat. People can read newly launched, running, and completed projects, inquire or buy, and request an appointment. The listing also includes Jantri, a unit converter, a loan calculator, revenue records, and TP/DP village maps.",
     store: "https://apps.apple.com/in/app/happy-home/id840060937",
+    poster: true,
     shots: ["/apps/happy-homes-2.jpg", "/apps/happy-homes-3.jpg", "/apps/happy-homes-1.jpg"],
+    shotAlts: [
+      "Happy Homes project list",
+      "Happy Homes project detail for Happy Excelencia",
+      "Happy Homes launch screen"
+    ],
     facts: [
       ["Platform", "iOS · Swift 3.1"],
       ["Focus", "Project showcase, bookings, complaints"],
@@ -183,8 +222,16 @@ export const work = [
     ],
     contribution: "Shipped the Flutter wallet, including transfers and in-app chat.",
     outcome: "",
+    role: "Flutter wallet, including transfers and in-app chat",
+    detail: "The App Store lists Heat Wallet as a secure Bitcoin messenger. The wallet uses the crypto key or recovery seed as the messenger identity. Tulipfox publishes it, and the listing says the wallet adds new blockchain protocols as they ship.",
     store: "https://apps.apple.com/us/app/heat-wallet/id6480459402",
+    poster: true,
     shots: ["/apps/heat-wallet-1.jpg", "/apps/heat-wallet-2.jpg", "/apps/heat-wallet-3.jpg"],
+    shotAlts: [
+      "Heat Wallet blockchain list",
+      "Heat Wallet messenger",
+      "Heat Wallet payment request"
+    ],
     facts: [
       ["Platform", "Flutter"],
       ["Focus", "Multi-coin wallet, transfers, chat"],
@@ -219,8 +266,15 @@ export const work = [
     ],
     contribution: "I took over the existing app, reskinned it, and updated it to Flutter 3+.",
     outcome: "",
+    role: "Took over the app, reskin, and update to Flutter 3+",
+    detail: "Drivers can browse every stop without sharing a location, or search along a route and by motorway exit. Stops can be filtered by services and operators. Each stop includes a map, restaurant details, and current offers. The App Store listing is AUTOHOF GUIDE.",
     store: "https://apps.apple.com/in/app/autohof-guide/id529745228",
     shots: ["/apps/autohof-1.jpg", "/apps/autohof-2.jpg", "/apps/autohof-3.jpg"],
+    shotAlts: [
+      "AutoHof home screen with stop categories",
+      "AutoHof route search",
+      "AutoHof service stations"
+    ],
     facts: [
       ["Platform", "Flutter"],
       ["Focus", "Autohof search, maps, route search"],
@@ -256,8 +310,15 @@ export const work = [
     ],
     contribution: "I took over the initial development phase in Flutter 3+ and deployed the app to the App Store and Play Store.",
     outcome: "",
+    role: "Initial development through App Store and Play Store release",
+    detail: "Sol Bi is a generative-AI business intelligence tool. It turns data from several sources into KPI insights. People ask questions in natural language and get answers on the go. Helios Solutions publishes it.",
     store: "https://apps.apple.com/us/app/sol-bi/id6741580890",
     shots: ["/apps/sol-bi-1.jpg", "/apps/sol-bi-2.jpg", "/apps/sol-bi-3.jpg"],
+    shotAlts: [
+      "Sol Bi home insights",
+      "Sol Bi list of KPI insights",
+      "Sol Bi question screen"
+    ],
     facts: [
       ["Platform", "Flutter 3+"],
       ["Focus", "Natural-language insights, KPIs"],

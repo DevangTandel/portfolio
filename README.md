@@ -1,6 +1,6 @@
 # Devangkumar Amratbhai Tandel
 
-Senior iOS Engineer · iOS Technical Lead · 12 years of mobile engineering
+Senior Mobile Engineer and Tech Lead with 12 years building native iOS and Flutter applications. Led teams of 4–10, from architecture and performance through App Store release.
 
 [+91 9737486969](tel:+919737486969) · [devangnargolwala@gmail.com](mailto:devangnargolwala@gmail.com) · [LinkedIn](https://www.linkedin.com/in/devangtandel/)
 
@@ -26,12 +26,12 @@ Senior iOS Engineer · iOS Technical Lead · 12 years of mobile engineering
 
 Aug 2025 – Jul 2026
 
-- Led end-to-end mobile development, from technical design and architecture through implementation, code review, testing, and production release.
+Technical lead for a four-person team on an internal vendor-audit app for a telecom client.
+
+- Cut application startup from 5 seconds to 2 seconds, a 60% improvement.
+- Owned mobile architecture, hands-on development, code reviews, mentoring, and release.
 - Defined architecture and development standards using Clean Architecture and MVVM.
-- Directed developers, reviewed code, identified technical risk, and kept implementations maintainable.
-- Worked with product, backend, QA, and other teams to turn requirements into technical solutions.
-- Joined estimation, implementation planning, debugging, and issue resolution.
-- Promoted coding standards, reusable components, and engineering quality across the team.
+- Early technical review with product, backend, and QA cut development rework by about 10%.
 
 ### Helios Solutions, Vadodara
 
@@ -39,31 +39,27 @@ May 2020 – Aug 2025
 
 **Associate Tech Lead**
 
-- Led roadmap planning for mobile development.
-- Evaluated feasibility, defined architecture, and planned execution for new requirements.
-- Estimated effort and structured outlines so delivery could stay on time.
+Hands-on technical lead for 6–8 engineers across three mobile applications.
 
-**Sr. Software Engineer**
-
-- Designed and developed 3 applications through publication, with cross-functional teams.
-- Built Flutter and native iOS (Swift) apps with attention to performance across screen sizes.
-- Developed and maintained native iOS and Flutter applications from scratch through App Store release.
+- Owned roadmap planning, feasibility, dependencies, and delivery milestones.
+- Cut release turnaround by about 10% using Fastlane for release preparation and validation.
+- Cleared a long-standing Google Play block caused by target SDK rules and an unrecoverable signing keystore, shipped a replacement app identity, and removed the old listing.
+- Earlier, as Sr. Software Engineer, designed and shipped 3 Flutter and native iOS applications through the App Store.
 
 ### Sr. Software Engineer · Uffizio India Software Consultants Pvt. Ltd, Valsad
 
 Jun 2018 – May 2020
 
-- Managed a team of 8–10 developers delivering GPS-based fleet tracking apps.
-- Implemented tracking, analytics, and geofencing modules in Swift.
-- Reduced the iOS error rate through profiling and debugging.
-- Delivered white-label applications and new modules for customer customizations.
+Led a team of 8–10 on GPS tracking, geofencing, and fleet applications.
+
+- Owned iOS implementation for tracking, analytics, and geofencing, extended the apps to iPad, and delivered white-label modules.
+- Reduced the iOS error rate by about 15% through profiling and debugging.
 
 ### iOS Developer · V2idea.com, Surat
 
 Nov 2016 – May 2018
 
-- Delivered 5+ custom iOS apps as the sole developer.
-- Handled UI, API integration, testing, and deployment.
+Sole developer for 5+ custom iOS applications, across UI, API integration, testing, and release.
 
 ### iOS Developer · Narola Infotech, Surat
 
