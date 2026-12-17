@@ -16,7 +16,7 @@ export const work = [
       "Performance of the map and location-heavy screens"
     ],
     contribution: "I designed the architecture and implemented the app, including the location service and map service. I also handled code review and task allocation.",
-    outcome: "Bug reports dropped by nearly 20%.",
+    outcome: "QA bugs dropped by nearly 20%.",
     role: "Architecture and implementation, including the location and map services",
     detail: "The App Store listing describes Trakzee as a vehicle-tracking app for a car, bike, or bus, including route recording. It names support for 200+ devices, notifications, a fuel-consumption report, real-time tracking, and a monthly driving and stoppage report. Uffizio publishes it.",
     store: "https://apps.apple.com/in/app/trakzee/id1396516275",
@@ -29,7 +29,7 @@ export const work = [
     facts: [
       ["Platform", "iOS · Swift 5"],
       ["Ownership", "Architecture and implementation"],
-      ["Outcome", "Bug reports down nearly 20%"],
+      ["Outcome", "QA bugs down nearly 20%"],
       ["Status", "Published on the App Store"]
     ],
     body: []
@@ -136,7 +136,7 @@ export const work = [
     outcome: "",
     role: "Bill-splitting and group-order module",
     detail: "The listing describes Dinenow as more than a food-order app: delivery, pickup, or at the table. People can filter restaurants, order and pay in the restaurant, reserve a table, and pre-order so the food is served when they arrive. A group can order together, set who pays and a per-person limit, and split the bill by people or by dishes. Dinenow GmbH publishes it.",
-    store: "https://apps.apple.com/in/app/dinenow/id1496734319",
+    store: "",
     poster: true,
     shots: ["/apps/dine-now-1.jpg", "/apps/dine-now-2.jpg", "/apps/dine-now-3.jpg"],
     shotAlts: [
@@ -147,7 +147,7 @@ export const work = [
     facts: [
       ["Platform", "iOS"],
       ["Focus", "Bill splitting and group orders"],
-      ["Status", "Published on the App Store"]
+      ["Status", "Listing no longer on the App Store"]
     ],
     body: [
       {

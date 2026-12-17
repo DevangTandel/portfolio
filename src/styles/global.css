@@ -405,6 +405,21 @@ body { overflow-x: hidden; }
 }
 .project-foot .btn.primary { color: #101321; }
 .project-foot .btn.secondary { color: #e8e9f2; }
+.project-foot .store-note {
+  flex: 1 1 calc(50% - 8px);
+  min-height: 44px;
+  display: grid;
+  place-items: center;
+  padding: 10px 12px;
+  border-radius: 12px;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.2;
+  text-align: center;
+  color: #9298a9;
+  background: #0c0e17;
+  border: 1px solid #242735;
+}
 .case-points {
   margin: 0 0 8px;
   padding-left: 1.1em;
@@ -628,6 +643,40 @@ footer > div a {
 }
 .actions {
   flex-wrap: wrap;
+}
+.stage-caption {
+  flex-direction: row;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  gap: 8px 20px;
+  bottom: 14px;
+  font: 500 13px/1.35 "DM Sans", sans-serif;
+  letter-spacing: 0;
+  color: #e4e7f2;
+}
+.stage-caption p {
+  margin: 0;
+  max-width: 250px;
+}
+@media (max-width: 720px) {
+  .hero-stage { height: auto; min-height: 560px; padding-bottom: 150px; }
+  .stage-caption { flex-direction: column; bottom: 16px; }
+  footer .status-line { display: block; flex: 1 1 100%; max-width: none; text-align: left; }
+}
+.stage-caption b {
+  display: block;
+  margin-bottom: 2px;
+  font: 600 11px "Space Grotesk", sans-serif;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #c6d0ff;
+}
+footer .status-line {
+  max-width: 460px;
+  font-size: 13px;
+  line-height: 1.45;
+  text-align: center;
+  color: #c5cad8;
 }
 footer > a:not(.brand) {
   display: inline-flex;

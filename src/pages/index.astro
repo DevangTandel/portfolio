@@ -11,7 +11,7 @@ import { work } from "../data/work.js";
       <div class="hero-copy">
         <div class="overline"><i></i> SENIOR iOS ENGINEER <b>•</b> MOBILE TECH LEAD</div>
         <h1>I architect and ship<br/>mobile products<br/><span>built to scale.</span></h1>
-        <p class="intro">Senior iOS engineer and mobile tech lead with 12 years shipping native iOS and Flutter products, from architecture through release.</p>
+        <p class="intro">Senior iOS engineer and mobile tech lead with 12 years shipping native iOS and Flutter. On Trakzee I owned the architecture and the location and map services.</p>
         <div class="actions">
           <a class="btn primary" href="#projects">View my work <span>↗</span></a>
           <a class="btn secondary" href="/resume.pdf">↓ &nbsp; Download résumé</a>
@@ -35,7 +35,10 @@ import { work } from "../data/work.js";
           <img class="device-shot" src="/apps/heat-wallet-1.jpg" alt="Heat Wallet on the App Store" />
           <div class="dynamic-island"></div>
         </div>
-        <div class="stage-caption"><span><i></i> SHIPPED ON THE APP STORE</span></div>
+        <div class="stage-caption">
+          <p><b>Trakzee</b> Architecture, location service, and map service.</p>
+          <p><b>Heat Wallet</b> Flutter wallet, including transfers and in-app chat.</p>
+        </div>
       </div>
     </section>
 
@@ -161,7 +164,11 @@ import { work } from "../data/work.js";
             </div>
             <div class="project-foot">
               <a class="btn primary" href={`/projects/${project.slug}`}>Project Details</a>
-              <a class="btn secondary" href={project.store} target="_blank" rel="noreferrer" aria-label={`${project.title} on the App Store`}>App Store</a>
+              {project.store ? (
+                <a class="btn secondary" href={project.store} target="_blank" rel="noreferrer" aria-label={`${project.title} on the App Store`}>App Store</a>
+              ) : (
+                <span class="store-note">Listing unavailable</span>
+              )}
             </div>
           </article>
         ))}
@@ -205,7 +212,7 @@ import { work } from "../data/work.js";
             <p class="where">Hyderabad</p>
             <p class="scope">Technical lead for a four-person team on an internal vendor-audit app for a telecom client.</p>
             <ul>
-              <li>Cut application startup from 5 seconds to 2 seconds, a 60% improvement.</li>
+              <li>Reduced code-related defects through code reviews, coding standards, and improved implementation practices.</li>
               <li>Owned mobile architecture, hands-on development, code reviews, mentoring, and release.</li>
               <li>Defined architecture and development standards using Clean Architecture and MVVM.</li>
               <li>Early technical review with product, backend, and QA cut development rework by about 10%.</li>
@@ -243,11 +250,10 @@ import { work } from "../data/work.js";
             <h3>iOS Developer</h3>
             <p class="org">V2idea.com</p>
             <p class="where">Surat</p>
-            <p class="scope">Sole developer for 5+ custom iOS applications, across development and release.</p>
+            <p class="scope">Sole developer for 5+ custom iOS apps, from UI through deployment.</p>
             <ul>
-              <li>Delivered 5+ custom iOS applications as the sole developer.</li>
-              <li>Worked across UI, API integration, testing, and App Store submission.</li>
-              <li>Built native iOS experiences in Swift, Objective-C, and UIKit.</li>
+              <li>Delivered 5+ custom iOS apps as the sole developer.</li>
+              <li>Handled the complete lifecycle, including UI design, API integration, testing, and deployment.</li>
             </ul>
           </article>
           <article>
@@ -313,7 +319,7 @@ import { work } from "../data/work.js";
   </main>
   <footer>
     <a class="brand" href="#top"><span class="monogram">DT</span><span>DevangKumar Tandel</span></a>
-    <span>Based in India · Open to global teams</span>
+    <span class="status-line">Based in India · Open to senior iOS and mobile tech lead roles. Last role ended Jul 2026.</span>
     <div>
       <a href="https://github.com/DevangTandel" target="_blank" rel="noreferrer">GITHUB ↗</a>
       <a href="https://www.linkedin.com/in/devangtandel/" target="_blank" rel="noreferrer">LINKEDIN ↗</a>

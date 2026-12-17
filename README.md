@@ -28,7 +28,7 @@ Aug 2025 – Jul 2026
 
 Technical lead for a four-person team on an internal vendor-audit app for a telecom client.
 
-- Cut application startup from 5 seconds to 2 seconds, a 60% improvement.
+- Reduced code-related defects through code reviews, coding standards, and improved implementation practices.
 - Owned mobile architecture, hands-on development, code reviews, mentoring, and release.
 - Defined architecture and development standards using Clean Architecture and MVVM.
 - Early technical review with product, backend, and QA cut development rework by about 10%.
@@ -59,7 +59,7 @@ Led a team of 8–10 on GPS tracking, geofencing, and fleet applications.
 
 Nov 2016 – May 2018
 
-Sole developer for 5+ custom iOS applications, across UI, API integration, testing, and release.
+Sole developer for 5+ custom iOS apps. Delivered them as the sole developer, and handled the complete lifecycle including UI design, API integration, testing, and deployment.
 
 ### iOS Developer · Narola Infotech, Surat
 

@@ -38,7 +38,11 @@ const { project } = Astro.props;
           </>
         ))}
         <p>APP STORE</p>
-        <b><a href={project.store} target="_blank" rel="noreferrer">View listing</a></b>
+        {project.store ? (
+          <b><a href={project.store} target="_blank" rel="noreferrer">View listing</a></b>
+        ) : (
+          <b>Listing no longer available</b>
+        )}
       </aside>
       {(project.detail || project.outcome) && (
         <article>
